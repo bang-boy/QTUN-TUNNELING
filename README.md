@@ -14,7 +14,7 @@
 ![be](https://raw.githubusercontent.com/boychongzen18/QTUN-TUNNELING/refs/heads/main/zipvn.jpg)
 
 #  QTUN SLOW_DNS
-![be](https://raw.githubusercontent.com/boychongzen18/QTUN-TUNNELING/refs/heads/main/slowsdns.jpg)
+![be](https://raw.githubusercontent.com/bang-boy/QTUN-TUNNELING/refs/heads/main/slowsdns.jpg)
 
 My Youtube    : https://www.youtube.com/@bangboy-opreker
 
