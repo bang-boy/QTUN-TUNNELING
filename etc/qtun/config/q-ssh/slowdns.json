@@ -1,1 +1,43 @@
-
+{
+  "inject_mode": "slowdns",
+  "listen": {
+    "host": "127.0.0.1",
+    "port": 1080
+  },
+  "concurrency": {
+    "enable": true,
+    "workers": 2,
+    "start_port": 1080
+  },
+  "ssh": {
+    "host": "43.228.214.176",
+    "port": 22,
+    "username": "boy",
+    "password": "boy"
+  },
+  "network": {
+    "type": "tcp"
+  },
+  "dns": {
+    "nameserver": "172.67.137.223",
+    "target_domain": "vip.baobao.biz.id",
+    "pubkey": "27f588ac681d10b1e63ccf6ad5b50ef07eaaf9d90b1d3a7cb0338da83d579e1a",
+    "query_type": "NULL"
+  },
+  "transport": {
+    "tls": false,
+    "host": "",
+    "path": "",
+    "sni": ""
+  },
+  "proxy": {
+    "enable": false,
+    "host": "",
+    "port": 0
+  },
+  "payload": {
+    "enable": false,
+    "request": "",
+    "expect": []
+  }
+}
